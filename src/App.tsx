@@ -4,34 +4,34 @@ import { AuthProvider } from './contexts/AuthContext';
 import { LanguageProvider } from './contexts/LanguageContext';
 import Header from './components/Layout/Header';
 import ProtectedRoute from './components/ProtectedRoute';
-import Home from './pages/Home';
-import About from './pages/About';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
-import Privacy from './pages/Privacy';
-import Blog from './pages/Blog';
-import Contact from './pages/Contact';
-import Cookies from './pages/Cookies';
-import Terms from './pages/Terms';
+import Home from './views/Home';
+import About from './views/About';
+import Login from './views/Login';
+import Signup from './views/Signup';
+import Privacy from './views/Privacy';
+import Blog from './views/Blog';
+import Contact from './views/Contact';
+import Cookies from './views/Cookies';
+import Terms from './views/Terms';
 
-import FAQs from './pages/Faqs';
+import FAQs from './views/Faqs';
 
 
-import Accessanduse from './pages/InstantOffer';
-import Team from './pages/Teams';
+import Accessanduse from './views/InstantOffer';
+import Team from './views/Teams';
 
-import Make2D from './pages/Features/Make2D';
-import Make3D from './pages/Features/Make3D';
-import CodeOptimizer2D from './pages/Features/CodeOptimizer2D';
-import CodeOptimizer3D from './pages/Features/CodeOptimizer3D';
-import GamePosterGenerator from './pages/Features/GamePosterGenerator';
-import Services from './pages/Services';
-import Media from './pages/AuctionsOverview';
+import Make2D from './views/Features/Make2D';
+import Make3D from './views/Features/Make3D';
+import CodeOptimizer2D from './views/Features/CodeOptimizer2D';
+import CodeOptimizer3D from './views/Features/CodeOptimizer3D';
+import GamePosterGenerator from './views/Features/GamePosterGenerator';
+import Services from './views/Services';
+import Media from './views/AuctionsOverview';
 import Footer from './components/Layout/Footer';
-import Invest from './pages/Invest';
-import InstantOffer from './pages/InstantOffer';
-import AuctionsOverview from './pages/AuctionsOverview';
-import Pricing from './pages/Pricing';
+import Invest from './views/Invest';
+import InstantOffer from './views/InstantOffer';
+import AuctionsOverview from './views/AuctionsOverview';
+import Pricing from './views/Pricing';
 
 
 

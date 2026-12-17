@@ -1,10 +1,10 @@
 import { WebsiteInfo } from '../../types';
 
 export const websiteInfo: WebsiteInfo = {
-  name: "Royality Exchange",
+  name: "distrvizintltrade.com",
   slogan: "Exchange the Royality of your Assets",
   logo: "/images/assests/logo.png",
-  favicon: "/images/assests/logo.png",
+  favicon: '/distrvizintltrade.png',
   linkedin : "d" ,
   instagram : "d" , 
   mail      : "experts@gmail.com" ,

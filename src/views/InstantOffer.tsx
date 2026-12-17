@@ -9,7 +9,7 @@ const InstantOffer = () => {
   const [yearsActive, setYearsActive] = useState('');
   const [contactInfo, setContactInfo] = useState({ name: '', email: '', phone: '' });
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     // Handle form submission logic here
     console.log({ royaltyType, artistName, catalogSize, annualIncome, incomeConsistency, yearsActive, contactInfo });
